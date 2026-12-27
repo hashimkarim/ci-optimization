@@ -58,6 +58,7 @@ https://www.blacksmith.sh/blog/how-much-engineering-time-does-self-hosted-ci-tak
 | **Ubicloud** | $0.002 premium (default) / $0.00125 standard | $0.00125 | per minute. $2.50/mo credit. | 30 GB/repo free | Ephemeral VM, JIT registration | `ubicloud-*` labels only. AGPL platform. | not confirmed | **Germany-only** regions. Linux only. |
 | **WarpBuild** | $0.004 | $0.003 | per minute | Transparent cache, unlimited, $0.20/GB-mo | Ephemeral VM | `warp-*` labels. Optional cache action and snapshots. | **No** ("cannot be installed on a personal account") | Hosted spot removed 2026-06-08 |
 | **RunsOn** | ~$0.0009 (your AWS, spot) | ~$0.0010 | AWS per-second + licence $350+/yr | S3 "magic cache", ECR Docker cache | EC2 per job in your account | label syntax. Exit means deleting the stack. | not confirmed (licence is free for personal use with a public backlink) | — |
+| **Zipline** | $0.002 | not offered | per millisecond, no minimum, queued time free. 12,000 free vCPU-min/mo. | `actions/cache` works unchanged, 500 GiB/org free, then $0.030/GiB-mo. Optional Docker layer cache, $0.250/GiB-mo. | New VM per job, own kernel, deleted when the job ends | `zipline-*` labels only | yes | Linux x64 only |
 | BuildJet | — | — | — | — | — | — | — | **Shut down 2026-03-31** |
 | Cirrus Runners | — | — | — | — | — | — | — | **Closed to new customers 2026-04-07** |
 
@@ -69,6 +70,7 @@ Namespace — https://namespace.so/blog/completing-the-circle-with-github-runner
 Ubicloud — https://www.ubicloud.com/docs/about/pricing , https://www.ubicloud.com/docs/about/regions , https://www.ubicloud.com/docs/github-actions-integration/security ;
 WarpBuild — https://www.warpbuild.com/faq , https://www.warpbuild.com/pricing , https://www.warpbuild.com/docs/ci/caching , https://www.warpbuild.com/docs/ci/cloud-runners ;
 RunsOn — https://runs-on.com/pricing/ , https://runs-on.com/caching/magic-cache/ ;
+Zipline — https://zipline.fast/pricing , https://zipline.fast/docs/sizes , https://zipline.fast/docs/cache , https://zipline.fast/docs/machine , https://zipline.fast/llm.md ;
 BuildJet — https://buildjet.com/for-github-actions/blog/we-are-shutting-down ;
 Cirrus — https://cirruslabs.org/
 
